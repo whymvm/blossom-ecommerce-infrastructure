@@ -13,6 +13,7 @@ The answers to the theoretical questions are in [THEORY.md](THEORY.md).
 ## Contents
 
 - [What it does](#what-it-does)
+- [Demo](#demo)
 - [Run it on your computer](#run-it-on-your-computer)
   - [Option 1: with Docker](#option-1-with-docker)
   - [Option 2: from the source code](#option-2-from-the-source-code)
@@ -30,6 +31,61 @@ The answers to the theoretical questions are in [THEORY.md](THEORY.md).
 - A new user can sign up and sign in.
 - Everyone can fill a cart. A signed-in user can place the order and see their old orders.
 - An admin can add, change and delete products.
+
+## Demo
+
+These short videos show the shop. They have captions and soft music, but no voice.
+
+<table>
+<tr>
+<td width="50%">
+
+**Registration and login**
+
+https://github.com/user-attachments/assets/6ef4324a-f513-4da7-9f99-77a25acc0982
+
+</td>
+<td width="50%">
+
+**Product list and search**
+
+https://github.com/user-attachments/assets/bf399218-7cb4-4879-bea7-05c726bf5fd9
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**Create an order**
+
+https://github.com/user-attachments/assets/c3e8fad3-f754-4123-b91d-f6631f19ef2e
+
+</td>
+<td width="50%">
+
+**Order history**
+
+https://github.com/user-attachments/assets/eacb2e18-d7a6-4778-b5b0-3507a76fd6d6
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**Admin**
+
+https://github.com/user-attachments/assets/0d8b1892-29b5-4041-9162-9b31415dea44
+
+</td>
+<td width="50%">
+
+**Swagger**
+
+https://github.com/user-attachments/assets/45b9760b-97eb-4b9d-97d6-0493e32aba45
+
+</td>
+</tr>
+</table>
 
 ## Run it on your computer
 
