@@ -1,0 +1,2 @@
+# The files run inside Linux containers, so they need Linux line endings on Windows too.
+* text=auto eol=lf
