@@ -10,6 +10,8 @@ You need only Docker. You do not need the source code, Java or Node.js. Docker d
 | API | `ghcr.io/whymvm/blossom-ecommerce-backend` | [blossom-ecommerce-backend](https://github.com/whymvm/blossom-ecommerce-backend) |
 | Database | `postgres` | |
 
+The answers to the theoretical questions are in [THEORY.md](THEORY.md).
+
 ## Start the shop
 
 You need:
